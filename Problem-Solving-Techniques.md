@@ -22,7 +22,6 @@ The **Two Pointer approach** is a technique often used for solving problems rela
 5. **Return the Result**:  
    - Return the result once the condition is met or when the loop terminates.
 
---- 
 
 ### **Use Cases for the Two-Pointer Approach**:
 1. **Pair Problems**:
