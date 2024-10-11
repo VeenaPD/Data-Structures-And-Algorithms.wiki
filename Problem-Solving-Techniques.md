@@ -40,3 +40,6 @@ The **Two Pointer approach** is a technique often used for solving problems rela
 
 5. **Removing Duplicates in a Sorted Array**:
    - Using one pointer to traverse and the other to track the next position for non-duplicates.
+
+---
+
